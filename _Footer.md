@@ -1,1 +1,1 @@
-The dotfiles project - Maciej Sypień
+[The dotfiles project](https://github.com/egel/dotfiles) - License MIT - Maciej Sypień 
