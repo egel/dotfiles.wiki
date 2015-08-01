@@ -1,4 +1,4 @@
-# Welcome to the Egel dotfiles wiki!
+## Welcome to the Egel dotfiles wiki!
 This project is small shell application builder of my daily dotfiles.
 
 #### It contains default configuration for:
