@@ -10,10 +10,12 @@ This project is small shell application builder of my daily dotfiles.
  - [Conky][conky-page] (desktop system monitor with [seamod theme][seamod-page])
 
 #### Few cool features, it brings out of the box:
+
  - personal configuration ready in 5 min!
  - git accounts management
  - it has theming per user/machine (default: server, desktop), and you can easly add your own theme!
- - is designed to be forked and start fast your own configuration
+ - designed to be forked and start fast your own configuration in mind
+ - stunning dark retro look, very gentle for your eyes
 
 ## Gallery
 If you're interested how it looks in detail, feel free to visit [gallery][local-repo-gallery]
