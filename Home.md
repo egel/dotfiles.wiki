@@ -1,1 +1,26 @@
-Welcome to the dot-files wiki!
+# Welcome to the Egel dotfiles wiki!
+This project is small shell application builder of my daily dotfiles.
+
+#### It contains default configuration for:
+
+ - [ZSH][zsh-page] (based on Oh-my-zsh)
+ - Git (Account management, aliases)
+ - Vim ([Gruvbox][gruvbox-github-repository] theme, [NeoBundle][neobundle-github-repository] plugin management)
+ - [Tmux][tmux-page] (key-bindings, copy-paste to clippboard)
+ - [Conky][conky-page] (desktop system monitor with [seamod theme][seamod-page])
+
+#### Few cool features, it brings out of the box:
+ - personal configuration ready in 5 min!
+ - git accounts management
+ - it has theming per user/machine (default: server, desktop), and you can easly add your own theme!
+ - is designed to be forked and start fast your own configuration
+
+## Gallery
+If you're interested how it looks feel free to visit Gallery
+
+[zsh-page]: http://zsh.sourceforge.net/
+[gruvbox-github-repository]: https://github.com/morhetz/
+[neobundle-github-repository]: https://github.com/Shougo/neobundle.vim
+[tmux-page]: https://tmux.github.io/
+[conky-page]: http://conky.sourceforge.net/
+[seamod-page]: http://kde-look.org/content/show.php/Conky+SeaMod?content=148718
