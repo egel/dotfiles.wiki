@@ -16,7 +16,7 @@ This project is small shell application builder of my daily dotfiles.
  - is designed to be forked and start fast your own configuration
 
 ## Gallery
-If you're interested how it looks feel free to visit Gallery
+If you're interested how it looks in detail, feel free to visit [gallery][local-repo-gallery]
 
 [zsh-page]: http://zsh.sourceforge.net/
 [gruvbox-github-repository]: https://github.com/morhetz/
@@ -24,3 +24,4 @@ If you're interested how it looks feel free to visit Gallery
 [tmux-page]: https://tmux.github.io/
 [conky-page]: http://conky.sourceforge.net/
 [seamod-page]: http://kde-look.org/content/show.php/Conky+SeaMod?content=148718
+[local-repo-gallery]: https://github.com/egel/dotfiles/wiki/Gallery
