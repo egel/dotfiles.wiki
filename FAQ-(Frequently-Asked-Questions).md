@@ -14,8 +14,3 @@ Available solutions:
 
 -   Reload current configuration `source ~/.zshrc`. 
 
-### Different PATH for Vim and MacVim
-Working solution for Mac OSX is to simple: `ln -s ~/.zshrc ~/.zprofile` 
-
-
-
