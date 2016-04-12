@@ -7,9 +7,11 @@
 
 ### Why I have wrong characters in my terminal (vim/tmux)
 Available solutions:
--   Set terminal/guake font that has powerline support, like `Hack` font 
-    (it should be installed during installation process).
+-   Set terminal/guake font that has **powerline fonts** support, like a `Hack` font 
+    (it should be installed during installation process of this dotfiles).
+    
     <a href="http://imgur.com/jmWHIwQ"><img src="http://i.imgur.com/jmWHIwQ.png" title="Set terminal font" width="350" /></a>
+
 -   Reload current configuration `source ~/.zshrc`. 
 
 ### Different PATH for Vim and MacVim
