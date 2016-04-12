@@ -1,7 +1,7 @@
 ### Table of contents
 
 1.  [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
-2.  [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
+2.  [Different PATH for Vim and MacVim](https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim)
 
 * * *
 
