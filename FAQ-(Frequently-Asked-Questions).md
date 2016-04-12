@@ -2,6 +2,7 @@
 
 1.  [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
 2.  [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
+
 * * *
 
 ### Why I have wrong characters in my terminal (vim/tmux)
