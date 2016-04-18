@@ -10,10 +10,9 @@ Available solutions:
 -   Set terminal/guake font that has **powerline fonts** support, like a `Hack` font 
     (it should be installed during installation process of this dotfiles).
     
-    <a href="http://imgur.com/7lSVvIw"><img src="http://imgur.com/7lSVvIw" title="Set terminal font for Mac OSX" width="300" /></a>
-    <a href="http://imgur.com/jmWHIwQ"><img src="http://i.imgur.com/jmWHIwQ.png" title="Set terminal font for Linux" width="300" /></a>
+    <a href="http://i.imgur.com/7lSVvIw.png"><img src="http://i.imgur.com/7lSVvIw.png" title="Set terminal font for Mac OSX" width="300" /></a>
+    <a href="http://i.imgur.com/jmWHIwQ"><img src="http://i.imgur.com/jmWHIwQ.png" title="Set terminal font for Linux" width="300" /></a>
 
 This issue is not caused by this setup. Here is reference <http://stackoverflow.com/a/24542893/1977012>
 
 -   Reload current configuration `source ~/.zshrc`. 
-
