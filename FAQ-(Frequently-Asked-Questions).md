@@ -6,6 +6,7 @@
     -   [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
 3.  Tmux
     -   [Resizing pane is not working for tmux on mac](#resizing-pane-is-not-working-for-tmux-on-mac)
+    -   [Tmux has weird dots inside terminal window (force rezise)]()
     
 
 * * *
@@ -23,8 +24,15 @@ This issue is not caused by this setup. Here is reference <http://stackoverflow.
 -   Reload current configuration `source ~/.zshrc`. 
 
 ### Different PATH for Vim and MacVim
-https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim)
+Solution: <https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim>
 
 
 ### Resizing pane is not working for tmux on mac
-http://superuser.com/questions/660013/resizing-pane-is-not-working-for-tmux-on-mac
+Solution: <http://superuser.com/questions/660013/resizing-pane-is-not-working-for-tmux-on-mac>
+
+### Tmux has weird dots inside terminal window (force rezise)
+If something like this (image below) happen to you probably need to force resize window.
+
+<a href="http://i.imgur.com/XsbT1DJ.png"><img src="http://i.imgur.com/XsbT1DJ.png" title="Tmux has weird dots inside terminal window" width="400" /></a>
+
+More: <http://unix.stackexchange.com/questions/218815/tmux-force-resize-window>
