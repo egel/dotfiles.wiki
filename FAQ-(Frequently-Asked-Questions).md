@@ -1,8 +1,12 @@
 ### Table of contents
 
-1.  [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
-2.  [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
-3.  [Resizing pane is not working for tmux on mac](#resizing-pane-is-not-working-for-tmux-on-mac)
+1.  Terminal
+    -   [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
+2.  Vim
+    -   [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
+3.  Tmux
+    -   [Resizing pane is not working for tmux on mac](#resizing-pane-is-not-working-for-tmux-on-mac)
+    
 
 * * *
 
