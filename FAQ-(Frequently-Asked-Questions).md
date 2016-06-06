@@ -1,7 +1,8 @@
 ### Table of contents
 
 1.  [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
-2.  [Different PATH for Vim and MacVim](https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim)
+2.  [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
+3.  [Resizing pane is not working for tmux on mac](#resizing-pane-is-not-working-for-tmux-on-mac)
 
 * * *
 
@@ -16,3 +17,10 @@ Available solutions:
 This issue is not caused by this setup. Here is reference <http://stackoverflow.com/a/24542893/1977012>
 
 -   Reload current configuration `source ~/.zshrc`. 
+
+### Different PATH for Vim and MacVim
+https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim)
+
+
+### Resizing pane is not working for tmux on mac
+http://superuser.com/questions/660013/resizing-pane-is-not-working-for-tmux-on-mac
