@@ -35,4 +35,6 @@ If something like this (image below) happen to you probably need to force resize
 
 <a href="http://i.imgur.com/XsbT1DJ.png"><img src="http://i.imgur.com/XsbT1DJ.png" title="Tmux has weird dots inside terminal window" width="400" /></a>
 
+Solution: `tmux attach -d`
+
 More: <http://unix.stackexchange.com/questions/218815/tmux-force-resize-window>
