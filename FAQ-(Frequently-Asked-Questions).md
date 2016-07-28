@@ -2,6 +2,8 @@
 
 1.  Terminal
     -   [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
+    -   [Fix default terminal key mapping](#fix-default-terminal-key-mapping)
+
 2.  Vim
     -   [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
 3.  Tmux
@@ -22,6 +24,17 @@ Available solutions:
 This issue is not caused by this setup. Here is reference <http://stackoverflow.com/a/24542893/1977012>
 
 -   Reload current configuration `source ~/.zshrc`. 
+
+### Fix default terminal key mapping
+-   Enable "Use Option as Meta Key"
+-   Fix default behaviour of default Mac terminal key mapping `Ctrl` + `<arrow keys>`:
+    -    `Ctrl` + `←` map to: `\033[1;5D`
+    -    `Ctrl` + `↑` map to: `\033[1;5A`
+    -    `Ctrl` + `→` map to: `\033[1;5C`
+    -    `Ctrl` + `↓` map to: `\033[1;5B` 
+
+<a href="http://i.imgur.com/5vCrhnF"><img src="http://i.imgur.com/5vCrhnF.png" title="Terminal key mapping" width="300" /></a>
+
 
 ### Different PATH for Vim and MacVim
 Solution: <https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim>
