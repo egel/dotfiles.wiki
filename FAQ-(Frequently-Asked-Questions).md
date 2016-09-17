@@ -3,6 +3,7 @@
 1.  Terminal
     -   [Why I have wrong characters in my terminal (vim/tmux)](#why-i-have-wrong-characters-in-my-terminal-vimtmux)
     -   [Fix default terminal key mapping](#fix-default-terminal-key-mapping)
+    -   [Terminal color pallete (gruvbox)](#terminal-color-pallete-gruvbox)
 
 2.  Vim
     -   [Different PATH for Vim and MacVim](#different-path-for-vim-and-macvim)
@@ -35,6 +36,13 @@ This issue is not caused by this setup. Here is reference <http://stackoverflow.
 
 <a href="http://i.imgur.com/5vCrhnF"><img src="http://i.imgur.com/5vCrhnF.png" title="Terminal key mapping" width="300" /></a>
 
+### Terminal color pallete (gruvbox)
+
+<a href="http://i.imgur.com/uI6GukA"><img src="http://i.imgur.com/uI6GukA.png" title="Default Mac OSX terminal pallete" width="300" /></a>
+
+<a href="http://i.imgur.com/HGJqkJW"><img src="http://i.imgur.com/HGJqkJW.png" title="Default Mint terminal pallete" width="300" /></a>
+
+***
 
 ### Different PATH for Vim and MacVim
 Solution: <https://github.com/egel/dotfiles/wiki/4.-Mac-configuration#different-path-for-vim-and-macvim>
