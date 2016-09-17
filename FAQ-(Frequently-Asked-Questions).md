@@ -41,7 +41,8 @@ For Mac OSX there is a nice repository <https://github.com/flipxfx/gruvbox-termi
 
 <a href="http://i.imgur.com/uI6GukA"><img src="http://i.imgur.com/uI6GukA.png" title="Default Mac OSX terminal pallete" width="300" /></a>
 
-For Linux distros I made simple mirror of grovbox colors. Use some color picker to get same results (ex: [gcolor2](http://gcolor2.sourceforge.net/))
+For Linux distros I made simple mirror of grovbox colors. Use some color picker (ex: [gcolor2](http://gcolor2.sourceforge.net/)) to get same results.
+
 <a href="http://i.imgur.com/HGJqkJW"><img src="http://i.imgur.com/HGJqkJW.png" title="Default Mint terminal pallete" width="300" /></a>
 
 ***
