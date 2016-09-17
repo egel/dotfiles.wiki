@@ -37,9 +37,11 @@ This issue is not caused by this setup. Here is reference <http://stackoverflow.
 <a href="http://i.imgur.com/5vCrhnF"><img src="http://i.imgur.com/5vCrhnF.png" title="Terminal key mapping" width="300" /></a>
 
 ### Terminal color pallete (gruvbox)
+For Mac OSX there is a nice repository <https://github.com/flipxfx/gruvbox-terminal>
 
 <a href="http://i.imgur.com/uI6GukA"><img src="http://i.imgur.com/uI6GukA.png" title="Default Mac OSX terminal pallete" width="300" /></a>
 
+For Linux distros I made simple mirror of grovbox colors. Use some color picker to get same results (ex: [gcolor2](http://gcolor2.sourceforge.net/))
 <a href="http://i.imgur.com/HGJqkJW"><img src="http://i.imgur.com/HGJqkJW.png" title="Default Mint terminal pallete" width="300" /></a>
 
 ***
